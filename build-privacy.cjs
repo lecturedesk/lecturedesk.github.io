@@ -38,10 +38,15 @@ const html = `<!doctype html>
 <h1>${inline(title)}</h1>
 ${updated ? `<p class="updated">${inline(updated)}</p>` : ''}
 ${out.join('\n')}
+<h2>Website analytics</h2>
+<p>This website uses Cloudflare Web Analytics to measure visits, page views, and page performance without using cookies. <a href="https://developers.cloudflare.com/web-analytics/about/">About Cloudflare Web Analytics</a></p>
 <h2>Website launch notifications</h2>
 <p>If you sign up on this site, your email address is stored in Google Forms and used by the publisher to notify you when that version is available.</p>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><picture><source srcset="img/icon-light-512.png" media="(prefers-color-scheme: dark)"><img src="img/icon-512.png" alt="" width="24" height="24"></picture>Lecture Desk</a><nav aria-label="Footer"><a href="index.html">Home</a><a href="index.html#download">Download</a></nav></div></footer>
+<!-- Cloudflare Web Analytics -->
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "921ff24a50234cefb9988601a2157764"}'></script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>
 `;
