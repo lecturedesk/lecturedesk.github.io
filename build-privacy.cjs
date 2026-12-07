@@ -40,6 +40,7 @@ ${updated ? `<p class="updated">${inline(updated)}</p>` : ''}
 ${out.join('\n')}
 <h2>Website analytics</h2>
 <p>This website uses Cloudflare Web Analytics to measure visits, page views, and page performance without using cookies. <a href="https://developers.cloudflare.com/web-analytics/about/">About Cloudflare Web Analytics</a></p>
+<p>We also count clicks on the Microsoft Store button and footer link. The counter saves daily totals for each link without storing cookies, IP addresses, or visitor IDs. It skips requests with Global Privacy Control enabled.</p>
 <h2>Website launch notifications</h2>
 <p>If you sign up on this site, your email address is stored in Google Forms and used by the publisher to notify you when that version is available.</p>
 </main>

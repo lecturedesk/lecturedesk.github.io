@@ -24,3 +24,21 @@ if (proof) {
     });
   }
 }
+
+// Count clicks on the Store links without delaying navigation.
+function countStoreClick(event) {
+  if (event.type === 'auxclick' && event.button !== 1) return;
+
+  const link = event.currentTarget;
+  fetch('https://lecture-desk-download-clicks.connor-tracy020.workers.dev/' + link.dataset.storeClick, {
+    method: 'POST',
+    credentials: 'omit',
+    keepalive: true,
+    referrerPolicy: 'no-referrer',
+  }).catch(() => {});
+}
+
+for (const link of document.querySelectorAll('[data-store-click]')) {
+  link.addEventListener('click', countStoreClick);
+  link.addEventListener('auxclick', countStoreClick);
+}
