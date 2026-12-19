@@ -1,6 +1,6 @@
 # Lecture Desk website
 
-The [Lecture Desk website](https://lecturedesk.github.io/) links Windows users to the Microsoft Store and accepts email signups for the Mac launch through Google Forms.
+The [Lecture Desk website](https://lecturedesk.app/) links Windows users to the Microsoft Store and accepts email signups for the Mac launch through Google Forms.
 
 - index.html, styles.css, and site.js are plain HTML, CSS, and JavaScript with no build step.
 - privacy.html is generated from the app privacy notice with node build-privacy.cjs <PRIVACY.md>. The generator adds the website notice about launch emails.

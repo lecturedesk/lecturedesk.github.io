@@ -1,4 +1,4 @@
-const siteOrigin = 'https://lecturedesk.github.io'
+const siteOrigin = 'https://lecturedesk.app'
 
 export default {
   async fetch(request, env) {
