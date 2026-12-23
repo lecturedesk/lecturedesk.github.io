@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Your library lives on your iPhone. You decide which recordings to send to Cloud, which to share with a computer and which to keep on this device.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; script-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Privacy on iPhone · Lecture Desk</title>
+<link rel="canonical" href="https://lecturedesk.app/iphone-privacy.html">
+<link rel="icon" href="img/favicon-64.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css?v=0718">
+<style>
+:root{--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;--sans:-apple-system,BlinkMacSystemFont,system-ui,sans-serif;--accent:#93401e}
+@media(prefers-color-scheme:dark){:root{--accent:#ffa97b}}
+.doc .brand{font:500 1.25rem/1.25 var(--serif);letter-spacing:-.02em}
+.doc .nav-inner{align-items:center;justify-content:space-between;gap:12px}
+.doc .brand img{flex:none}.product{color:var(--ink-2);font:500 .875rem var(--sans);letter-spacing:.01em}
+.doc .legal-page h1{font-size:clamp(2.25rem,5.2vw,3.2rem);letter-spacing:-.035em}
+.doc .legal-page h2{font-size:clamp(1.55rem,3vw,2rem);letter-spacing:-.025em}
+.doc .prose a{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:.07em}
+.doc .prose strong{color:var(--ink);font-weight:600}
+.doc .prose ol{padding-left:1.35rem}
+.doc .prose li::marker{font-weight:600;color:var(--accent)}
+.doc .prose .lead{font:400 clamp(1.2rem,2vw,1.38rem)/1.5 var(--serif);color:var(--ink);margin:24px 0}
+.doc .prose .on-this-page summary{padding-block:7px}
+.doc .prose .on-this-page a{padding-block:5px}
+@media(max-width:540px){.doc .legal-page aside nav{gap:0}.doc .legal-page aside a{padding:11px 9px;font-size:.84rem;min-height:44px}.doc .legal-page aside [aria-current]::before{display:none}}
+@media(max-width:370px){.doc .brand{font-size:1.1rem}.doc .prose .updated{font-size:.81rem}.doc .legal-page aside a{padding-inline:12px}}
+</style>
+</head>
+<body class="doc">
+<a class="skip" href="#content">Skip to content</a>
+<header class="nav scrolled"><div class="wrap nav-inner"><a class="brand" href="index.html"><picture><source srcset="img/icon-light-512.png" media="(prefers-color-scheme:dark)"><img src="img/icon-512.png" alt="" width="30" height="30"></picture>Lecture Desk</a><span class="product">iPhone</span></div></header>
+<main class="wrap legal-page" id="content">
+<aside><nav aria-label="Lecture Desk for iPhone"><a href="iphone-support.html">Support</a><a aria-current="page" href="iphone-privacy.html">Privacy</a><a href="iphone-terms.html">Terms</a></nav></aside>
+<article class="prose">
+<h1>Privacy on iPhone</h1>
+<p class="updated">December 23, 2026 · Lecture Desk for iPhone</p>
+<p class="lead">Your library lives on your iPhone. You decide which recordings to send to Cloud, which to share with a computer and which to keep on this device.</p>
+<details class="on-this-page"><summary>On this page</summary><nav aria-label="Page sections"><a href="#local">What stays on your iPhone</a><a href="#cloud">What you send to Cloud</a><a href="#delivery">Background delivery and deletion</a><a href="#pairing">Sending to a computer</a><a href="#account">Accounts, support and purchases</a><a href="#controls">Your choices and privacy requests</a><a href="#provider">Where data is processed</a></nav></details>
+<section aria-labelledby="local"><h2 id="local">What stays on your iPhone</h2>
+<p>Connor Tracy, based in the United States, operates Lecture Desk and Lecture Desk Cloud. This notice covers the iPhone app, its extensions and the Cloud features you use from the app. You can use the recorder, add personal notes and listen to saved audio without signing in.</p>
+<p>Lecture Desk keeps audio, lecture titles, class names, typed notes, marks, captions and saved study materials in its local library. It marks library files for exclusion from device backups. Export work you want to keep before removing the app. Signing out leaves the library on the phone.</p>
+<p><strong>Microphone.</strong> Recording requires your permission. If recording is already underway it can continue when you switch apps or lock the screen. The Live Activity can show status, elapsed time, mark count and controls on the Lock Screen. You can turn it off in Settings. Stop recording with the red square.</p>
+<p><strong>Live preview.</strong> This optional setting asks for Apple speech recognition permission. It uses on-device recognition when available. Draft captions stay on the phone. If you later choose Cloud, transcription uses the original audio.</p>
+<p><strong>Audio from another app.</strong> Starting an iOS screen broadcast can make screen, microphone and app audio buffers available to our extension. Lecture Desk discards screen frames and microphone buffers and saves only available app audio. Other app sounds can be included. An iOS App Group moves the recording from the extension to your library. It does not share it with other developers. Choosing a video in Photos or Files extracts audio locally. The original remains in the source app.</p></section>
+<section aria-labelledby="cloud"><h2 id="cloud">What you send to Cloud</h2>
+<p>Signing in does not upload your library. Before you send a recording, we explain who receives it and ask for permission. Get all necessary permission from speakers and rights holders for both recording and AI processing.</p>
+<ul>
+<li><strong>Transcription.</strong> We prepare a compressed copy of the recording and send it over an encrypted connection through Cloudflare to Modal. Our worker cleans up its working file after normal processing. <a href="https://modal.com/docs/guide/security#data-retention">Modal may keep the uploaded audio and transcription results for up to seven days</a>, including after a cancellation.</li>
+<li><strong>Notes, flashcards and practice.</strong> We send transcript text through Cloudflare and OpenRouter to AI providers to create study material. Providers can process the content in readable form to respond.</li>
+<li><strong>Ask.</strong> Your iPhone searches eligible Cloud material. After consent, the selected passages, question and sometimes a previous question go through Cloudflare and OpenRouter to AI providers. A library question can include passages from several lectures. The app saves single-lecture history locally. Class and library conversations are temporary. You can reset your Ask permission in Settings.</li>
+</ul>
+<p>We request private, non-training routing for AI text. <a href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter and model providers may retain material for safety or abuse prevention</a> or when legally required. AI answers can be wrong. Avoid sharing personal information you do not need to include.</p></section>
+<section aria-labelledby="delivery"><h2 id="delivery">Background delivery and deletion</h2>
+<p>You can turn off <strong>Finish in the background</strong> before a new eligible upload. If you leave it on and agree, iOS may send the selected recording when the app is in the background. The app removes the staged copy after transfer or cancellation and checks for abandoned copies on reconnection. Your original stays in your library.</p>
+<p>For background delivery, our service temporarily stores encrypted transcript and notes data in Cloudflare D1. D1 does not store the recording itself. Only the signed-in account and originating device can retrieve this result through the app, for up to <strong>24 hours after the upload is accepted</strong>. Open the app within that time to save it. Notifications are optional, generated on the device and omit lecture content.</p>
+<p>Once the result is saved, Lecture Desk requests deletion of the temporary delivery copy. Cancelling, deleting the pending lecture or signing out also requests removal. If a connection fails, deletion can be delayed. Expired copies become unavailable and a scheduled cleanup removes them from the active service. <a href="https://developers.cloudflare.com/d1/reference/time-travel/">Cloudflare recovery backups</a> can persist for up to 30 more days. The delivery window and the seven-day Cloud study window are separate. Stopping a job cannot recall data that has already reached a provider.</p></section>
+<section aria-labelledby="pairing"><h2 id="pairing">Sending to a computer</h2>
+<p>Pairing uses the camera to read a code and the local network to connect to the chosen computer. Connection credentials stay in Keychain until you forget that pairing. The phone can see class names and the titles of shared lectures. Pairing does not create a Cloud backup.</p>
+<p>Sending a lecture can copy its audio, marks, personal notes and completed study materials through an encrypted local connection. Draft captions and Ask history stay here. A compatible desktop can process audio with Local AI and return study material. Delete copies separately on each device. Signing out of Cloud does not unpair the computer.</p></section>
+<section aria-labelledby="account"><h2 id="account">Accounts, support and purchases</h2>
+<p>We use email, account and installation identifiers, registered device information, session credentials, network information such as IP address, plan and purchase identifiers, usage counts and job status to provide the service, enforce allowances, prevent abuse and resolve failures. Login sessions are kept in Keychain. Email sign-in uses a password hash. We use Resend to send password recovery mail. Codes expire. Email providers and operational records can outlast a code.</p>
+<p>If you use Apple or Google, the provider supplies an account identifier and email. Apple lets you use a relay address. We store an encrypted Apple credential for revocation. If revocation fails when you delete your account, an encrypted retry record can remain for up to 24 hours before scheduled cleanup.</p>
+<p>Apple manages App Store purchases. We use transaction and subscription status to apply access. Accounts with an existing direct subscription may have a Stripe customer and subscription record. We do not receive your full payment card number from the App Store. If you contact support, we receive the address, message and attachments you choose to send.</p>
+<p>We do not sell personal information, use it for targeted advertising or track you across other companies’ apps and sites. These support pages do not contain advertising or analytics scripts. Hosting and security services can receive network, browser and request information when you visit them.</p></section>
+<section aria-labelledby="controls"><h2 id="controls">Your choices and privacy requests</h2>
+<p>Open a lecture’s menu and choose <strong>Delete lecture</strong> to remove its local copy. Copies in Photos, Files, on a paired computer or already shared remain separate. Use <strong>Settings → Delete Cloud account</strong> to remove your account and associated service records. This does not erase your iPhone library or cancel an Apple subscription. <a href="iphone-support.html#subscriptions">Manage subscriptions separately</a>.</p>
+<p>We keep account records while needed to run your account. We may keep a limited record of trial eligibility to prevent repeated free grants and retain data needed for billing, tax, fraud prevention, legal obligations, security and dispute resolution. Service providers retain their own operational and legally required records. We remove or de-identify data when it is no longer needed for those purposes.</p>
+<p>To request access, correction, deletion, a copy or a review of a privacy decision, write to <a href="mailto:privacy@lecturedesk.app">privacy@lecturedesk.app</a>. We may need to verify that the account is yours. Local-only material is accessible from your own device. You can withdraw permissions in the app or in iPhone Settings. This affects future use.</p></section>
+<section aria-labelledby="provider"><h2 id="provider">Where data is processed</h2>
+<p>We and our providers may process data in the United States and other countries. Their privacy laws may differ from yours. We may disclose information when required by law or to protect the service or people from harm. This service is for people aged 13 or older who also meet any higher minimum age where they live. If a child below that age has provided information, contact us so we can investigate and remove it as appropriate.</p>
+<p>We update this notice when our practices change and will provide additional notice or seek permission where required. See the <a href="iphone-terms.html">terms for iPhone</a> for the rules that apply to the service.</p></section>
+<p class="policy-contact">Contact <a href="mailto:support@lecturedesk.app">support@lecturedesk.app</a> for help or <a href="mailto:privacy@lecturedesk.app">privacy@lecturedesk.app</a> for a privacy request. Please leave out passwords, reset codes, payment details and private recordings.</p>
+</article>
+</main>
+</body>
+</html>
